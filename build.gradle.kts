@@ -20,8 +20,8 @@ plugins {
     idea
     jacoco
     id("io.github.goooler.shadow") version "8.1.8"
-    id("io.freefair.lombok") version "9.5.0"
-    id("com.gorylenko.gradle-git-properties") version "4.0.1"
+    id("io.freefair.lombok") version "9.8.3"
+    id("com.gorylenko.gradle-git-properties") version "4.0.2"
 }
 
 group = "org.powernukkitx"
